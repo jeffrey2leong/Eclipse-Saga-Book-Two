@@ -1,0 +1,30 @@
+[
+ {
+  "out": "art/source/suri_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 2151,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young desert scout girl of about sixteen with warm brown skin, a bright friendly determined face, and long black hair in one thick braid over her shoulder. She wears a white head scarf pushed back, a short teal tunic with sand-gold embroidery, a wide orange sash at the waist, loose cream trousers tucked into tall soft leather boots, leather bracers, and a small quiver of arrows on her back. A short curved recurve bow is strapped across her back. She is standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/vega_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 2152,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original tall dusk knight, a young man with long straight silver hair and a calm proud face, wearing ornate black and deep purple plate armour with thin silver trim, a high collar, and a long tattered black cape hanging behind him, armoured boots. A short black sword with a violet edge is sheathed at his hip. He is standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/item_caravanbow.png",
+  "w": 640,
+  "h": 640,
+  "seed": 5901,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A short curved recurve bow of pale desert wood wrapped with teal cloth and sand-gold thread at the grip, with a small orange tassel, strung and lying at an angle. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_nightedge.png",
+  "w": 640,
+  "h": 640,
+  "seed": 5902,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A short black sword with a glowing violet edge, a dark steel cross-guard with thin silver trim and a grip wrapped in deep purple leather, lying at an angle. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ }
+]

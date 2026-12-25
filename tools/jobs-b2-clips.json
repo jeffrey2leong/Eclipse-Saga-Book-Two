@@ -1,0 +1,92 @@
+[
+ {
+  "name": "arrive_dunehaven",
+  "bg": "art/ds_bg_harbour.png",
+  "seed": 11,
+  "prompt": "A sailing ship lies at the stone dock of a desert harbour town under a small dim red sun in an orange sky. The ship rocks gently on the green sea, its sails and the small flag stir in the warm wind, small waves lap against the dock, thin clouds drift slowly, heat shimmers over the sand hills. Nobody is on the dock."
+ },
+ {
+  "name": "boss_cinder",
+  "bg": "art/ds_bg_citadel.png",
+  "cut": "art/ds_cinder_cut.png",
+  "share": 0.881,
+  "x": 0.55,
+  "seed": 112,
+  "prompt": "A giant in armour of black cooled lava with glowing orange cracks stands in a roofless stone court under a dark red sky. Above him a small red sun hangs in a ring of black iron chains that stays still. The flames on his shoulders flicker, the fire in the cracks of his armour glows and dims, sparks and embers drift upward, the fires in the braziers along the wall flicker. He stays in place."
+ },
+ {
+  "name": "suri_joins",
+  "bg": "art/ds_bg_dunes.png",
+  "cut": "art/suri_cut.png",
+  "share": 0.8,
+  "x": 0.5,
+  "glow": "225,170,90",
+  "seed": 114,
+  "prompt": "Golden sand dunes with green glass shards under a red sun. A girl scout in a green tunic and white headscarf stands still in the middle, holding a wooden bow. Fine sand drifts past in the wind, the glass shards on the dunes sparkle, a soft warm amber light glows around her. She stands perfectly still and stays the same size."
+ },
+ {
+  "name": "sun_red",
+  "bg": "art/ds_bg_sunrise.png",
+  "seed": 13,
+  "prompt": "A big red-gold sun shines over a wide golden desert with a dark ruined fortress on the left and a far town with palm trees. The sun glows and its light pulses softly, bright light ripples and sparkles across the glass dunes like water, thin clouds drift slowly, fine sand blows gently over the stone floor."
+ },
+ {
+  "name": "boss_regent",
+  "bg": "art/ic_bg_keep.png",
+  "cut": "art/ic_regent_cut.png",
+  "share": 0.89,
+  "x": 0.55,
+  "seed": 15,
+  "prompt": "A giant brass clockwork robot with four arms and a crown of gears sits inside a clock tower, in front of a huge round glass clock face between two great brass gears. The big gears on the walls turn slowly, the small gears on its crown turn, thin steam drifts up, pale light flickers through the glass and gleams on the brass. It stays in place."
+ },
+ {
+  "name": "sun_silver",
+  "bg": "art/ic_bg_keep.png",
+  "seed": 116,
+  "prompt": "A quiet room inside a clock tower, with a huge round glass clock face between two great brass gears and a wooden desk. The two great brass gears turn slowly. Clear bright silver light glows steadily through the glass clock face and gleams on the polished floor. Everything else is still."
+ },
+ {
+  "name": "vega_joins",
+  "bg": "art/jg_bg_canopy.png",
+  "seed": 117,
+  "prompt": "An empty wooden platform high among giant trees in a dark rainy jungle. Heavy rain falls straight down in grey sheets, raindrops splash on the wet wooden boards, mist drifts slowly between the tree trunks, the hanging vines and ropes sway a little."
+ },
+ {
+  "name": "boss_queen",
+  "bg": "art/jg_bg_court.png",
+  "cut": "art/jg_queen_cut.png",
+  "share": 0.881,
+  "x": 0.5625,
+  "foot": 0.055,
+  "seed": 18,
+  "prompt": "A stern queen in heavy dark blue plate armour and a long armoured gown, with a crown of black coral and a coral staff, stands in a flooded stone hall. Waterfalls run down the walls between the pillars, the water on the floor ripples, water swirls around the hem of her gown, her long teal hair and cloak drift slowly as if under water, the blue orb on her staff glows. She stays in place."
+ },
+ {
+  "name": "sun_blue",
+  "bg": "art/jg_bg_garden.png",
+  "seed": 119,
+  "prompt": "A sunny jungle garden with wooden beds of small green and yellow plants beside a river, under hanging baskets of moss. The small plants sway very gently in a light breeze. Thin white mist rises slowly from the river. The sunlight flickers softly. Everything else is still.",
+  "note": "the file in video/ was encoded once more at crf 40 to bring it down to about 0.45 MB"
+ },
+ {
+  "name": "boss_king",
+  "bg": "art/cn_bg_throne.png",
+  "cut": "art/cn_king_cut.png",
+  "share": 0.917,
+  "x": 0.5,
+  "seed": 20,
+  "prompt": "A giant statue king made of red and orange rock, with a stone crown and no face, stands with both stone hands raised in a hall of red rock pillars. Dust and small stones fall from the ceiling, glowing gold cracks in the pillars and floor pulse with light, a dim gold light flickers from the hole in the roof, dust drifts across the floor. He stays in place."
+ },
+ {
+  "name": "sun_gold",
+  "bg": "art/cn_bg_sunrise.png",
+  "seed": 21,
+  "prompt": "A bright golden sun bursts out of a cracked dark stone shell above a round stone sun dial on a red rock mesa, with stone statues on the canyon cliffs. The golden sun glows and pulses, its rays of light sweep slowly and shimmer, small pieces of the dark shell drift apart, clouds drift slowly, warm light flickers on the stone floor."
+ },
+ {
+  "name": "four_suns",
+  "bg": "art/cn_bg_foursuns.png",
+  "seed": 22,
+  "prompt": "A wide view from a red cliff over a whole land at evening, with four suns in the sky: a red sun over a desert, a silver sun over a far city, a blue sun over a jungle and a gold sun over canyons. The four suns glow and twinkle softly, their light shimmers on the sea and the land, clouds drift slowly across the sky, mist moves over the jungle."
+ }
+]

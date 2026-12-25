@@ -1,0 +1,212 @@
+[
+ {
+  "out": "art/source/jg_orla.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3500,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original jungle village head healer, a calm woman of about fifty with dark brown skin, grey-streaked black hair tied up in a green cloth wrap, and kind tired eyes. She wears a long sleeveless moss-green robe over a cream tunic, a necklace of wooden beads, a woven reed belt hung with small cloth herb pouches, and sandals, and she holds a small clay pot with one pale yellow seedling in both hands. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/jg_pim.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3501,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original jungle village boy of about eleven, a cheerful young raft builder with tan skin, messy short black hair and a gap-toothed grin. He wears a wide woven reed hat pushed back on his head, a short yellow sleeveless tunic, rolled-up brown trousers, bare feet, a coil of rope over one shoulder, and he holds a small wooden mallet in one hand. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/jg_tolo.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3502,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original jungle village bridge keeper, a tall broad-shouldered man of about forty with dark skin, a shaved head and a short black beard, a watchful serious face. He wears a dark teal sleeveless coat over a cream shirt, a wide leather belt with a brass horn hanging from it, thick rope wound over one shoulder, knee-high leather boots, and he leans on a long wooden pole. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/jg_nanu.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3503,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original jungle village elder, a very old small woman with deep brown wrinkled skin, long white hair in two thin braids and bright sharp eyes. She wears a wide cloak made of layered dry reeds like a rain cape, a faded blue dress under it, many shell bracelets, and she holds a tall walking stick with a small wooden rain gauge cup tied to its top. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/jg_mosi.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3504,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original jungle village innkeeper, a big jolly round-bellied man of about forty-five with brown skin, curly black hair, a wide moustache and a huge warm smile. He wears a white shirt with rolled sleeves, a bright orange apron with a water lily flower embroidered on it, loose green trousers and sandals, and he carries a steaming wooden soup bowl in one hand and a ladle in the other. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/jg_beka.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3505,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original jungle village boat smith, a strong young woman of about thirty with light brown skin, short dark red hair tied back with a leather band, and a confident smile. She wears a thick leather apron over a sleeveless dark blue top, long leather gloves, brown trousers, sturdy boots, a small hammer and tongs on her belt, and she rests one hand on a wooden boat oar standing upright beside her. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/jg_frog.png",
+  "w": 1024,
+  "h": 768,
+  "seed": 3506,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A venom hopper: a giant jungle frog the size of a large dog, glossy bright blue skin with black and yellow warning stripes, wide mouth with a long curled tongue, bulging orange eyes, strong back legs bent ready to leap, drops of green poison on its back. Body turned to the left, seen from the side in three-quarter view, crouched and ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_snapper.png",
+  "w": 1024,
+  "h": 768,
+  "seed": 3507,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A bog snapper: a huge armoured swamp turtle monster as big as a cart, a thick dark green spiked shell covered in moss and small water plants, a heavy hooked beak open wide, small glowing yellow eyes, thick scaly legs with claws, a short spiked tail, mud and water dripping from it. Body turned to the left, seen from the side in three-quarter view, ready to bite. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_eel.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3508,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A spark eel: a giant river eel monster rearing up out of a coil like a snake, sleek dark blue-black skin with glowing electric yellow stripes along its sides, a long ribbon fin down its back, a wide mouth of small sharp teeth, pale glowing eyes, small yellow sparks crackling along its body. Body turned to the left, seen from the side in three-quarter view, head raised to strike, tail coiled on the ground. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_vine.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3509,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A strangler vine: a monster plant made of thick twisting dark green vines woven into a tall rough body, a central bud head like a closed flower with a jagged mouth and two glowing amber eyes, two long whip-like vine arms with thorns raised to each side, roots spreading like feet, a few pale yellow leaves. Body turned to the left, seen from the side in three-quarter view, ready to lash out. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_moth.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3510,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A lantern moth: a giant jungle moth monster as big as a person, wide dusty green and brown wings with large glowing pale yellow eye spots like lanterns, a furry white body, long feathery antennae, six thin legs, a soft glow at the end of its abdomen, shimmering dust falling from its wings. Body turned to the left, seen from the side in three-quarter view, hovering in the air. Whole body and both wings visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_heron.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3511,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A gloom heron: a tall sinister marsh bird monster with dark slate-blue and black feathers, a very long sharp dagger beak, a long curved neck, a ragged crest of black feathers, glowing pale blue eyes, wide wings spread, long thin legs with claws tucked up under it, mist trailing from its wing tips. Body turned to the left, seen from the side in three-quarter view, flying low and ready to stab. Whole body and both wings visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_queen.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3512,
+  "prompt": "Full body boss monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. The drowned queen: a tall regal water sorceress queen with pale blue-green skin and long flowing dark teal hair that drifts as if under water, a tall crown of black coral and dark pearls, a long layered gown of deep blue and black that turns into flowing water and waves at the hem, glowing cold blue eyes, one arm raised holding a sceptre of black coral topped with a dark blue orb, the other arm stretched out with water curling around the hand, strands of water weed and small shells in her gown. Body turned to the left, seen from the side in three-quarter view, floating just above the ground. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/jg_bg_reedhollow.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3513,
+  "prompt": "Background painting for a Japanese RPG town screen, detailed painted fantasy concept art with rich colours. The main platform of a jungle village built on tall wooden stilts above a wide brown river, on a rainy day under a dim dark blue sky: round reed-thatched huts on stilts, an inn with a glowing lantern on the left, raised wooden planting beds full of pale yellow wilting plants in the middle, a boat workshop with a small forge and an upturned boat on the right, rope bridges leading away to other huts between giant jungle trees, a wide flat deck of wet wooden planks across the whole front of the picture, light rain falling, warm lamp light in the doorways. Friendly but worried mood. Eye-level view across the deck. The walls are plain reed and wood with nothing hanging on them: no signs, no signboards, no notice boards, no posters, no banners with marks, no letters, no writing of any kind. No characters, no people, no creatures, no interface."
+ },
+ {
+  "out": "art/source/jg_bg_mangrove.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3514,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A road of wide wooden planks laid across a flooded mangrove swamp on a dim rainy day: tangled arching mangrove roots on both sides, still brown water, hanging moss, tall dark trees fading into grey mist, a dark blue sun dimly seen through the clouds, light rain. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_bg_canopy.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3515,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A wide wooden platform high in the top of a giant dark jungle, joined to others by rope bridges: enormous tree trunks and thick hanging vines all around, a heavy roof of dark leaves overhead that lets almost no light through, a few patches of softly glowing green moss on the bark, drifting mist, rain dripping. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_bg_court.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3516,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A vast flooded throne hall inside a sunken jungle palace: tall pillars overgrown with black coral and water weed, a still dark lake filling the back of the hall, a throne of black coral rising from the water in the far centre, waterfalls running down the walls, cold blue light glowing from under the water, a broken roof showing a dark blue sun above. A wide flat floor of wet pale stone in front. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_dg_1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3517,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. The entrance hall of a sunken jungle palace: a floor of pale stone slabs under a thin film of clear water, carved stone walls covered in roots and hanging vines, two rows of worn pillars, dim blue-green light coming down through gaps in the roof with rain falling through them, a dark arched doorway in the far wall. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_dg_2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3518,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A dark overgrown gallery inside a sunken jungle palace: a dry stone floor scattered with fallen leaves, thick vines hanging from the ceiling like curtains, patches of softly glowing green moss on the walls and pillars giving the only light, pale wilted flowers, an arched doorway in the far wall. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_dg_3.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3519,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A quiet dry chamber deep inside a sunken jungle palace, below the river: a smooth stone floor, thick glass-like crystal windows in the walls with dark green river water and drifting water weed behind them, a small alcove on the left good for a camp, old carved stone benches, soft blue light, an arched doorway in the far wall. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_dg_4.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3520,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. The last chamber before the throne hall of a sunken jungle palace: a wide wet stone floor, four low stone bowls standing in a row, shallow channels of water running along the walls, black coral growing on the pillars, and in the centre of the far wall a great doorway completely closed by a thick curtain of pale thin living vines, cold blue light glowing through the gaps. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_map.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3521,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A vast flooded jungle under grey rain clouds, with a wide brown river winding from the bottom left to the top right. At the lower left a village of small round thatched huts on stilts joined by rope bridges, with boats tied up. In the middle a mangrove swamp crossed by a long plank road. To the upper left a side river with a broken wooden bridge. In the lower middle a mud bank with a small camp of tents and a fire. Above the centre a thick dark canopy of giant trees joined by rope bridges. To the right a small old stone store house among reeds. At the top right a half-sunken stone palace in a dark lake, glowing soft blue. Winding paths and plank roads connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/source/jg_bg_ford.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3522,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. The muddy bank of a jungle side river on a rainy day: the broken posts of a washed-away wooden bridge standing in the brown water, a heap of flood wreckage on the bank with wooden barrels, planks and coils of rope, reeds on the far bank, mist over the water. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_bg_still.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3523,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A small healers camp on a mud bank in a flooded jungle: two simple cloth tents with sleeping mats, a cooking fire with a black iron pot hanging over it, a row of clay water jars, a wooden frame holding folded cloth and a basket of clean pale sand, brown river behind, light rain. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_bg_store.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3524,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. An old stone store house of jungle healers standing dry on a river bank in warm sunlight after a flood: a round building with a mossy thatched roof and a heavy wooden door, shelves of clay jars seen through a window, heaps of green and yellow leaves on the ground by the door, wet reeds drying, bright blue sky. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_bg_garden.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3525,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. The healers garden of a jungle village on stilts in fresh warm sunlight just after long rain: long raised wooden planting beds full of small plants with pale yellow leaves just turning green, clumps of softly glowing green moss hung on strings above the beds, drops of water shining, thin mist rising from the river behind, a bright blue sun in a clearing sky. A wide flat clear floor fills the lower half of the picture where characters can stand. Eye-level view. No characters, no people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/jg_item_moss.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3526,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A soft round clump of bright green moss that glows with its own gentle green-yellow light, tiny shining spores floating just above it, a few drops of dew on it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/jg_item_pearl.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3527,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A single large pearl shaped like a raindrop, pale blue and silver with a soft shine, resting in half of an open grey river shell. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/jg_item_waders.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3528,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A pair of tall waterproof wading boots made of dark green oiled leather with woven reed cuffs at the top and thick ridged soles, standing side by side. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/jg_item_satchel.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3529,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small healers shoulder satchel of brown leather with a green cloth flap fastened by a wooden toggle, a bunch of green herbs and the corked tops of two small glass bottles showing at the top. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ }
+]

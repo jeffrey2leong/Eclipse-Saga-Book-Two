@@ -1,0 +1,37 @@
+[
+ {
+  "out": "art/source/ds_sela.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 4004,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. An original cheerful desert innkeeper woman of about fifty with tanned skin, a round kind face, laughing eyes and grey-streaked dark hair tied up in a green head cloth, wearing a long sand-yellow dress with green embroidery, a white apron and leather sandals, holding a brass oil lamp in one hand. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 4040,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture. The entrance hall of a black stone desert fortress: a floor of dark stone slabs with drifts of sand blown in, thick square pillars on both sides, a tall open gateway at the back showing dunes and a dim red sky, iron fire bowls burning low. The place is completely empty and deserted: nobody is there, no people, no figures, no statues of people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 4041,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture. A dry cistern hall inside a black stone desert fortress: a wide stone floor, a huge empty round water basin at the back with dry stone spouts above it, cracked blue tiles on the walls, heat haze, soft orange light from slits high in the walls, a quiet corner on the left. The place is completely empty and deserted: nobody is there, no people, no figures, no statues of people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel3.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 4042,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture. A long forge gallery inside a black stone desert fortress: a floor of dark iron plates, channels of glowing orange molten rock running along both walls, rows of empty armour stands, heavy chains hanging from the roof, red light and drifting sparks. The place is completely empty and deserted: nobody is there, no people, no figures, no statues of people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel4.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 4043,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture. A round sundial hall inside a black stone desert fortress: a wide stone floor carved with the hour lines of a giant sundial, a tall bronze pointer standing in the middle throwing a long red shadow, a great sealed bronze doorway in the far wall, bronze fire bowls along the walls, a round opening in the roof showing a small dark red sun. The place is completely empty and deserted: nobody is there, no people, no figures, no statues of people, no creatures, no text, no letters, no signs, no interface."
+ }
+]

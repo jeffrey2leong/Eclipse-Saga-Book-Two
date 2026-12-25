@@ -1,0 +1,126 @@
+[
+ {
+  "out": "art/source/ds_odel.png", "w": 768, "h": 1024, "seed": 3100,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A tall thin old desert town leader with dark brown skin, a short white beard and kind tired eyes, wearing a long sand-coloured robe with a wide blue sash, a white head wrap, and a bronze chain of office shaped like a small water drop, holding a long measuring rod marked with notches. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_nessa.png", "w": 768, "h": 1024, "seed": 3101,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A calm middle-aged desert woman with brown skin and black hair in a long plait, wearing a sky-blue dress with white trim and a cream shawl over her shoulders, a ring of small brass measuring cups hanging from her belt, holding a clay water jug against her hip with both hands. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_jorun.png", "w": 768, "h": 1024, "seed": 3102,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A neat young desert gate clerk man with light brown skin, short curly black hair and a serious careful face, wearing a dark green sleeveless coat over a cream tunic, loose trousers and sandals, a leather satchel across his chest, holding a rolled scroll with a red wax seal in one hand and a brass stamp in the other. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_pim.png", "w": 768, "h": 1024, "seed": 3103,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A bright cheerful girl of about twelve with brown skin, two short messy black pigtails and a big gap-toothed smile, wearing round brass goggles pushed up on her forehead, a patched yellow tunic, short trousers, sandals and a tool belt, holding a small glass dome with drops of water inside it in both hands. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_sela.png", "w": 768, "h": 1024, "seed": 3104,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A big round cheerful desert innkeeper man with tanned skin, a thick black moustache and a wide laugh, wearing a red waistcoat over a white shirt with rolled sleeves, baggy striped trousers, a small round orange cap and a white apron, holding a brass oil lamp in one hand. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_brakka.png", "w": 768, "h": 1024, "seed": 3105,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A strong broad-shouldered desert blacksmith woman with dark skin, short grey hair under a rust-red headband and a stern fair face, wearing a thick brown leather apron over a sleeveless grey tunic, heavy gloves and boots, holding a large iron hammer resting on her shoulder. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ds_scuttler.png", "w": 1024, "h": 768, "seed": 3110,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A sand scuttler: a large armoured desert creature like a giant scorpion crossed with a beetle, a thick sand-yellow and brown shell of overlapping plates, two heavy pincers, six jointed legs, a long curved tail raised over its back ending in a clear glass-like sting, small glowing amber eyes. Body turned to the left, seen from the side in three-quarter view, crouched and ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_kite.png", "w": 1024, "h": 1024, "seed": 3111,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. An ember kite: a fierce desert bird of prey with wide wings spread open, feathers of dark red and black that glow orange at the tips like hot coals, a hooked black beak, bright yellow eyes, long black talons, a forked tail trailing small sparks. Body turned to the left, seen from the side in three-quarter view, hovering and ready to dive. Whole body and both wings visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_lizard.png", "w": 1024, "h": 768, "seed": 3112,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A glassback lizard: a large four-legged desert lizard with rough orange and brown scales, a row of tall clear glass crystals growing along its back that glow red from inside, a wide flat head, open jaws with small sharp teeth, yellow eyes, a thick tail. Body turned to the left, seen from the side in three-quarter view, crouched and ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_wisp.png", "w": 768, "h": 1024, "seed": 3113,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A mirage wisp: a floating desert spirit made of shimmering heat haze and pale gold sand, a round glowing head with two large empty white eyes, two long thin arms of swirling sand, a body that narrows into a twisting tail of dust with no legs, small sparkling grains drifting around it. Body turned to the left, seen from the side in three-quarter view, floating and reaching forward. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_husk.png", "w": 768, "h": 1024, "seed": 3114,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A cinder husk: an empty suit of burnt black iron armour that walks by itself, cracked plates with red-hot glowing edges, grey ash and thin smoke drifting out of the joints, a closed helmet with two orange lights for eyes, one arm holding a heavy scorched iron mace, the other a dented round shield. Body turned to the left, seen from the side in three-quarter view, in a heavy battle stance. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_sentinel.png", "w": 1024, "h": 1024, "seed": 3115,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A brazier sentinel: a tall heavy guardian statue of dark bronze shaped like an armoured giant, its head a great open bronze fire bowl full of bright orange flames, a round furnace door glowing in its chest, thick arms ending in huge fists, engraved sun patterns on its shoulders, glowing seams between its plates. Body turned to the left, seen from the side in three-quarter view, towering and ready to strike. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_cinder.png", "w": 1024, "h": 1024, "seed": 3120,
+  "prompt": "Full body boss monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. The Ember Lord: a towering giant warlord in armour of black cooled lava, bright orange fire glowing in every crack, a tall crown of jagged black rock with flames rising from it like hair, a face hidden behind a smooth dark mask with two burning white eyes, a long ragged cloak of smoke and embers, one huge hand raised holding a small dark red sun inside a ring of black iron, the other hand a fist of burning coal. Body turned to the left, seen from the side in three-quarter view, towering and ready to strike. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ds_bg_dunehaven.png", "w": 1344, "h": 768, "seed": 3130,
+  "prompt": "Background painting for a Japanese RPG town screen, detailed painted fantasy concept art with rich warm colours. The square of a desert port and caravan town on a hot day under a dim red-orange sky: flat-roofed houses of pale sandstone with blue doors and striped cloth awnings, an inn with a hanging brass lamp on the left, a round stone well with a wooden crane in the middle, rows of empty water barrels, a tall arched caravan gate at the back with dunes beyond it, a blacksmith forge glowing on the right, a few small glass domes on stands, palm trees, the masts of ships in a harbour in the far distance. A wide flat floor of packed sand and worn paving stones fills the whole lower half of the picture as empty open ground. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_harbour.png", "w": 1344, "h": 768, "seed": 3131,
+  "prompt": "Background painting for a Japanese RPG story screen, detailed painted fantasy concept art with rich colours. The harbour of a desert port town at noon under a dim dark-red sun in a dusty orange sky: a long stone dock with rows of empty wooden barrels, a wooden sailing ship with cream sails tied up on the right, pale sandstone houses with flat roofs climbing a low hill on the left, golden dunes behind the town, calm dark turquoise water. A wide flat floor of worn dock stones fills the whole lower half of the picture as empty open ground. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_dunes.png", "w": 1344, "h": 768, "seed": 3132,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A desert of tall golden sand dunes under a dim red sun: sheets and spikes of clear greenish desert glass sticking out of the sand and catching the light along the back, wind-blown sand, a dusty orange sky, heat haze on the horizon. A wide flat floor of hard rippled sand with a few flat pieces of glass fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the sand. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_wells.png", "w": 1344, "h": 768, "seed": 3133,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. An old caravan road across a dry rocky desert under a dim red sun: a line of round stone wells with broken wooden frames and empty buckets along the back, cracked dry earth, dead palm trunks, tall red rock pillars, a dark fortress far away on the horizon with a red glow above it, a dusty orange sky. A wide flat floor of cracked baked earth and worn road stones fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the road. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_citadel.png", "w": 1344, "h": 768, "seed": 3134,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A great round court with no roof inside a black stone fortress in the desert: a small dark red sun held in a ring of black iron chains high above the court, tall black pillars and burning bronze fire bowls along the back, walls with thin glowing orange cracks, drifting sparks, a dark orange sky. A wide flat floor of dark stone tiles marked with the lines of a giant sundial fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the floor. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_sunrise.png", "w": 1344, "h": 768, "seed": 3135,
+  "prompt": "Background painting for a Japanese RPG story screen, detailed painted fantasy concept art with rich warm colours. A wide desert seen from a high place just after the sun has come back: a large bright red-gold sun shining in a clear sky, long golden dunes with sheets of desert glass sparkling like a sea, a black stone fortress on the left with its roof broken open, a far-away town with palm trees and blue water on the horizon. A wide flat floor of warm sunlit stone fills the whole lower half of the picture as empty open ground. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel1.png", "w": 1344, "h": 768, "seed": 3140,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. The entrance hall of a black stone desert fortress: a floor of dark stone slabs with drifts of sand blown in, thick square pillars on both sides, a tall open gateway at the back showing dunes and a dim red sky, iron fire bowls burning low. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel2.png", "w": 1344, "h": 768, "seed": 3141,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A dry cistern hall inside a black stone desert fortress: a wide stone floor, a huge empty round water basin at the back with dry stone spouts above it, cracked blue tiles on the walls, heat haze, soft orange light from slits high in the walls, a quiet corner on the left. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel3.png", "w": 1344, "h": 768, "seed": 3142,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A long forge gallery inside a black stone desert fortress: a floor of dark iron plates, channels of glowing orange molten rock running along both walls, rows of empty armour stands, heavy chains hanging from the roof, red light and drifting sparks. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_dg_citadel4.png", "w": 1344, "h": 768, "seed": 3143,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A round sundial hall inside a black stone desert fortress: a wide stone floor carved with the hour lines of a giant sundial, a tall bronze pointer standing in the middle throwing a long red shadow, a great sealed bronze doorway in the far wall, bronze fire bowls along the walls, a round opening in the roof showing a small dark red sun. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ds_map_desert.png", "w": 1344, "h": 768, "seed": 3150,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A wide golden desert beside the sea. At the lower left a small port town of pale flat-roofed houses with a harbour and one sailing ship. A caravan road runs from the town to the upper right. In the middle left a field of tall dunes with shining green glass shards. At the upper left a ring of three small carts with red flags. In the middle right a line of small round stone wells along the road. At the lower right a lonely waystation with one brass statue. At the bottom centre a split rock casting a shadow. At the top right a black stone fortress with a small dark red sun above it. Turquoise sea on the left and bottom, red rock hills on the right. Winding dirt paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/source/ds_bg_caravan.png", "w": 1344, "h": 768, "seed": 3151,
+  "prompt": "Background painting for a Japanese RPG story screen, detailed painted fantasy concept art with rich colours. A stranded caravan among golden dunes under a dim red sun: three wooden carts standing in a ring with red flags on tall poles, one cart leaning on a broken wheel, water barrels and bundles stacked beside them, cloth shades stretched between the carts, a dusty orange sky. A wide flat floor of hard sand fills the whole lower half of the picture as empty open ground. No characters, no people, no animals, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_guide.png", "w": 1344, "h": 768, "seed": 3152,
+  "prompt": "Background painting for a Japanese RPG story screen, detailed painted fantasy concept art with rich colours. An old desert waystation beside a caravan road under a dim red sun: a small domed stone hut with a blue door, a dry stone trough, and in front of it a tall brass statue of a robed guide on a round base with one arm held out pointing into the empty dunes, gears and dials set into its chest, a dusty orange sky. A wide flat floor of packed sand and worn stones fills the whole lower half of the picture as empty open ground. No people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_bg_cache.png", "w": 1344, "h": 768, "seed": 3153,
+  "prompt": "Background painting for a Japanese RPG story screen, detailed painted fantasy concept art with rich warm colours. A quiet place in a golden desert under a bright warm red-gold sun in a clear sky: one tall red rock split down the middle casting a long sharp shadow across the sand, a line of small stone caravan markers leading away, sparkling pieces of desert glass, far dunes. A wide flat floor of smooth sand fills the whole lower half of the picture as empty open ground. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ds_quest_stills.png", "w": 768, "h": 768, "seed": 3160,
+  "prompt": "A single game picture for a Japanese RPG quest log, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A row of three small dew stills: clear glass domes on round clay dishes standing on wooden stands, drops of water running down the inside of the glass into little clay cups, one dome cracked and empty. Whole objects visible, centred, seen slightly from above. Only the objects, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ds_quest_caravan.png", "w": 768, "h": 768, "seed": 3161,
+  "prompt": "A single game picture for a Japanese RPG quest log, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A wooden desert caravan cart with a red flag on a tall pole, loaded with three water barrels tied down with rope, one wheel broken and lying on the ground beside it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people, no animals."
+ },
+ {
+  "out": "art/source/ds_item_glass.png", "w": 640, "h": 640, "seed": 3170,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A rough shard of clear pale green desert glass, smooth and melted on one side and sandy on the other, with a warm golden shine inside it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ds_item_coal.png", "w": 640, "h": 640, "seed": 3171,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A lump of black coal the size of a fist with deep cracks that glow bright red and orange from inside, a tiny spark rising from it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ }
+]

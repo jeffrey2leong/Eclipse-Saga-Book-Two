@@ -1,0 +1,16 @@
+[
+ {
+  "out": "art/source/ds_item_striders.png",
+  "w": 640,
+  "h": 640,
+  "seed": 5601,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A pair of desert boots called sand striders: light tan leather boots with wide flat soles like small sand shoes, wrapped with strips of sand-coloured cloth and tied with a red cord, a little golden sand on the toes. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ds_item_scarf.png",
+  "w": 640,
+  "h": 640,
+  "seed": 5602,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A sunshade scarf: a long folded desert scarf of light cream cloth with a wide orange and red woven border and small tassels at the ends, neatly rolled in a loose coil. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ }
+]

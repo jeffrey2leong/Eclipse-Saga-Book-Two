@@ -1,0 +1,150 @@
+[
+ {
+  "out": "art/source/cn_imra.png", "w": 768, "h": 1024, "seed": 3700,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A calm proud town headwoman of about fifty with brown skin, silver-streaked black hair in a high knot held by a gold pin, wearing a long rust-red robe with a wide sand-coloured sash and a heavy necklace of polished amber stones, a carved wooden staff of office in one hand. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_tobin.png", "w": 768, "h": 1024, "seed": 3701,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A gentle very old teacher man with a short white beard, round wire spectacles and a kind, slightly sad face, wearing a long cream tunic under a faded ochre waistcoat with many pockets, a soft brown cap, and holding a fan of small blank picture cards showing only simple ink drawings of faces. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_nessa.png", "w": 768, "h": 1024, "seed": 3702,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A sharp-eyed young woman gate-keeper of about twenty with tanned skin and short dark red hair under a leather headband, wearing a sleeveless sand-coloured tunic, a studded leather chest guard, dark trousers and sturdy boots, a thick book with a brass lock held under one arm and a ring of keys at her belt. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_jorim.png", "w": 768, "h": 1024, "seed": 3703,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A big cheerful bridge builder man in his forties with a broad grin, dark skin and a curly black beard, wearing a rolled-sleeve linen shirt, a leather tool belt with a mallet and wooden pegs, patched brown trousers and heavy boots, a thick coil of rope over one shoulder and a knotted measuring cord in his hand. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_pell.png", "w": 768, "h": 1024, "seed": 3704,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A round jolly innkeeper man in his fifties with rosy cheeks, a bald head and a bushy ginger moustache, wearing a striped orange and cream shirt, a long white apron and soft slippers, holding a clay jug in one hand and a folded blanket over the other arm. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_quarra.png", "w": 768, "h": 1024, "seed": 3705,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A strong quiet stone smith woman in her thirties with broad shoulders, light brown skin and long black hair in a thick plait dusted with pale stone dust, wearing a heavy grey leather apron over a sleeveless dark green tunic, thick gloves, and holding a stone-cutter's hammer and a long steel chisel. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_friend.png", "w": 768, "h": 1024, "seed": 3706,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A tall friendly guardian statue that is alive: a smooth figure carved from red sandstone, with a simple calm carved face, two round softly glowing golden eyes, broad shoulders, long arms resting at its sides, bands of carved wave patterns around its chest and wrists, small plants growing in the cracks of its shoulders. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/cn_skitter.png", "w": 1024, "h": 768, "seed": 3710,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A canyon skitter: a low six-legged desert lizard the size of a pony with a back covered in plates of red and orange striped sandstone, a wide flat head with small bright yellow eyes, and a long tail curled up over its back ending in a sharp stone spike. Body turned to the left, seen from the side in three-quarter view, crouched and ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_kite.png", "w": 1024, "h": 768, "seed": 3711,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A dust kite: a large lean canyon bird of prey with wide ragged wings of sand-brown and rust feathers, a hooked beak, a crest of pale feathers, long talons, and thin trails of golden dust streaming from its wingtips. Body turned to the left, seen from the side in three-quarter view, wings spread in the air, diving and ready to attack. Whole body visible including both wings, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_roller.png", "w": 1024, "h": 768, "seed": 3712,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A sunbaked roller: a giant armoured beetle with a thick dome shell of cracked baked red clay glowing orange in the cracks like hot coals, six short strong legs, two curved horns on its head, pushing a large round boulder in front of it with its front legs. Body turned to the left, seen from the side in three-quarter view, ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_echo.png", "w": 768, "h": 1024, "seed": 3713,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A cracked echo: a broken guardian statue that walks, carved from red sandstone, with a simple carved face split by a deep crack, two round eyes glowing angry red, one arm missing below the elbow and the other ending in a heavy stone fist, bands of carved wave patterns on its chest, chips and cracks all over its body. Body turned to the left, seen from the side in three-quarter view, lurching forward and ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_mask.png", "w": 768, "h": 768, "seed": 3714,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. An echo mask: a large floating stone mask as tall as a person, the broken-off face of a giant statue, carved from pale sandstone with a round open mouth and two hollow eyes glowing red, rings of small stone chips circling slowly around it. Turned slightly to the left, seen in three-quarter view, hovering in the air and ready to attack. Whole creature visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_gatekeeper.png", "w": 768, "h": 1024, "seed": 3715,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A gate echo: a very tall heavy guardian statue that walks, carved from dark stone and plated with dull bronze on its chest, shoulders and forearms, a helmet-shaped head with a narrow slit glowing red, holding in both hands a huge stone gate bar like a club, a ring of large bronze keys hanging from its waist. Body turned to the left, seen from the side in three-quarter view, standing firm and ready to attack. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_king.png", "w": 768, "h": 1024, "seed": 3720,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. The Hollow King: a towering giant statue of a king carved from red and gold striped canyon rock, with a tall jagged stone crown, a smooth blank face with no eyes, nose or mouth, a wide open hole in the middle of its chest through which a dim dark-gold sun glows inside its empty body, long heavy arms with huge open hands raised, a cloak of hanging rock slabs. Facing the viewer, turned slightly to the left, towering and ready to attack. Whole body visible from crown to feet, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_super.png", "w": 768, "h": 1024, "seed": 3721,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. The Sunless Titan: an enormous dark giant with a body of black shadow and no face, wearing four huge cracked burnt-out sun discs as armour, one dull red disc on its chest, one dull silver disc on its left shoulder, one dull blue disc on its right shoulder and one dull gold disc as a shield on its arm, with thin violet light leaking from the cracks, long clawed hands, a crown of broken rays. Facing the viewer, turned slightly to the left, towering and ready to attack. Whole body visible from head to feet, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/cn_bg_highmesa.png", "w": 1344, "h": 768, "seed": 3730,
+  "prompt": "Background painting for a Japanese RPG town screen, detailed painted fantasy concept art with rich warm colours. The square of a town built on top of a flat red mesa high above a deep canyon on a clear day: square adobe and sandstone houses with flat roofs and wooden ladders, an inn with a glowing lantern on the left, a stone smith's workshop with an open front and blocks of cut stone on the right, a market awning of striped orange cloth in the middle, clay pots, a round stone well, a rope bridge leading away over the canyon in the distance, red and gold striped cliffs far away. Friendly and peaceful. Eye-level view across the square with a wide flat open ground of pale stone. The walls are plain clay and stone with nothing hanging on them: no signs, no signboards, no notice boards, no posters, no banners with marks, no letters, no writing of any kind. No characters, no people, no creatures, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_canyon.png", "w": 1344, "h": 768, "seed": 3731,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A road along the rim of a vast deep canyon: red and gold striped rock walls falling away along the back, stone spires and arches in the distance, a few broken stone statues leaning at the roadside, dry thorn bushes, a hazy sky with a dim dark-gold sun. A wide flat floor of pale dusty rock and packed sand fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the road. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_steps.png", "w": 1344, "h": 768, "seed": 3732,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A broad landing on a huge stairway cut into the face of a red canyon cliff: carved stone steps climbing away up the cliff along the back, tall empty stone plinths at each side, carved railings, the canyon dropping away far below on one side, a hazy sky with a dim dark-gold sun. A wide flat floor of worn red stone slabs fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the landing. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_throne.png", "w": 1344, "h": 768, "seed": 3733,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A vast throne hall carved inside a canyon cliff: rows of giant square pillars of red rock along the back, a huge empty throne of red stone on a raised step in the far middle, a round hole in the roof showing a dark-gold eclipsed sun with dim light falling through dust, long cracks in the walls glowing faint gold. A wide flat floor of polished red and gold stone fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the hall. No characters, no people, no creatures, no statues, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_dg1.png", "w": 1344, "h": 768, "seed": 3734,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. The entrance hall of a great hall carved into a red canyon cliff: a smooth floor of red sandstone, tall square pillars on both sides, empty alcoves in the walls, warm daylight falling in through the open doorway behind, a dark archway in the far wall on the right. No people, no creatures, no statues, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/cn_dg2.png", "w": 1344, "h": 768, "seed": 3735,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A long gallery inside a canyon cliff: a floor of worn red stone slabs, walls carved with rows of simple round stone faces, fallen blocks at the sides, shafts of dusty golden light from narrow slits high up, a dark archway in the far wall on the right. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/cn_dg3.png", "w": 1344, "h": 768, "seed": 3736,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A quiet round chamber inside a canyon cliff, once a schoolroom for statues: a smooth sandy floor, low stone benches in a half circle at the sides, shelves cut into the walls holding blank stone tablets, a crack in the roof letting in a beam of soft light, a small sheltered corner on the left, a dark archway in the far wall on the right. No people, no creatures, no statues, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/cn_dg4.png", "w": 1344, "h": 768, "seed": 3737,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A grand antechamber deep inside a canyon cliff: a wide floor of polished red and gold stone, huge pillars on both sides, braziers burning with dim gold flame, and in the middle of the far wall an enormous sealed stone door carved with one large calm stone face with closed eyes. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/cn_map.png", "w": 1344, "h": 768, "seed": 3738,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A kingdom of deep red and gold canyons. At the lower left a town of flat-roofed clay houses on top of a wide flat mesa, joined to the land around it by rope bridges. A road runs from it along the canyon rim through the middle of the map. In the lower middle the road forks at a deep crack crossed by two rope bridges, with a small ledge beyond them. To the upper left a great natural arch of striped rock. From the middle a long stairway cut into the cliff climbs to the upper right, where a huge hall is carved into the highest cliff with a small sun dial glowing soft gold on top. At the lower right a wide round dark crater. A thin river at the bottom of the canyons. Winding dirt paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/source/cn_bg_fork.png", "w": 1344, "h": 768, "seed": 3739,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A fork in a canyon road at the edge of a deep crack: two rope bridges with wooden planks leading away over the gap, one to the left and one to the right, an empty stone plinth between them, red and gold striped cliffs on the far side, a hazy sky. A wide flat floor of pale dusty rock fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the road. No characters, no people, no creatures, no statues, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_arch.png", "w": 1344, "h": 768, "seed": 3740,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A huge natural arch of striped sandstone standing over a canyon, its layers of red, orange, cream and gold rock clearly visible like the pages of a book, blue sky seen through the arch, small tools and brushes laid out on a cloth by a rock at the side. A wide flat floor of smooth pale rock fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down toward the arch. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_ledge.png", "w": 1344, "h": 768, "seed": 3741,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A hidden ledge on the side of a red canyon cliff: a shallow cave mouth in the rock wall along the back with old clay jars and a wooden rack, a rope bridge ending at the left edge, the canyon falling away into blue haze on the right, warm evening light. A wide flat floor of smooth red rock fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the ledge. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_crater.png", "w": 1344, "h": 768, "seed": 3742,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. The floor of a wide dark crater at the far end of a canyon at dusk: a ring of broken black rock walls along the back, four huge cracked burnt-out stone discs half buried in the ground far away, thin violet mist, four small bright suns of red, silver, blue and gold low in the sky beyond the rim. A wide flat floor of dark ash-grey rock fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the crater. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_sunrise.png", "w": 1344, "h": 768, "seed": 3743,
+  "prompt": "Background painting for a Japanese RPG story screen, detailed painted fantasy concept art with rich warm colours. The flat top of a high red mesa with a great round stone sun dial in the middle, and above it a huge bright golden sun bursting out of a cracked dark shell, rays of gold light pouring over a wide land of red canyons, tall stone statues on distant cliffs with their faces lifted to the light. Joyful and bright. A wide flat floor of pale stone fills the lower part of the picture as empty open ground. Eye-level view. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_bg_foursuns.png", "w": 1344, "h": 768, "seed": 3744,
+  "prompt": "Background painting for a Japanese RPG ending screen, detailed painted fantasy concept art with rich colours. A wide view at evening from the edge of a high red mesa across a whole continent: four bright suns shining in one great sky, a red sun over a far golden desert on the left, a silver-white sun over a distant city of iron towers, a blue sun over a green misty jungle, and a large warm golden sun close above red canyons on the right. Each sun casts its own colour of light on the land below it. On the far left edge of the horizon one thin strip of land lies in darkness under an empty patch of sky with no sun. Peaceful and grand. A flat ledge of pale stone fills the bottom of the picture as empty open ground. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/cn_item_sunstone.png", "w": 640, "h": 640, "seed": 3750,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A rough lump of warm golden-yellow stone the size of a fist, with bands of orange running through it and a soft glow like sunlight inside. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/cn_item_shard.png", "w": 640, "h": 640, "seed": 3751,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A broken piece of a red sandstone statue, flat and sharp-edged, carved with a neat pattern of thin lines like a maze that glows faint gold. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/cn_item_lens.png", "w": 640, "h": 640, "seed": 3752,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A round magnifying lens of clear crystal in a bronze ring with a short carved stone handle, a small gold tick mark shape engraved on the ring, a bright sparkle on the glass. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/cn_item_fourcrest.png", "w": 640, "h": 640, "seed": 3753,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A round golden crest badge set with four small shining sun-shaped jewels, one red, one silver, one blue and one gold, arranged in a ring, with one empty round setting at the top where a fifth jewel is missing. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/cn_item_goldlight.png", "w": 640, "h": 640, "seed": 3754,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small ball of warm golden light like a tiny sun, floating just above a shallow bowl of red stone, with soft rays and little sparks around it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/cn_quest_cards.png", "w": 640, "h": 640, "seed": 3755,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A fan of thin stone picture cards tied with a red cord, each card showing only a simple painted portrait of a different person: old and young, tall and small, in cloaks of many different colours. The cards carry pictures only. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/cn_quest_bridge.png", "w": 640, "h": 640, "seed": 3756,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small neat model of a rope bridge with wooden planks, stretched between two blocks of red rock, each block fixed with a golden-yellow stone anchor. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ }
+]

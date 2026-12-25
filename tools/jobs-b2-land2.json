@@ -1,0 +1,233 @@
+[
+ {
+  "out": "art/source/ic_iva.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3300,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original character: a brisk, kind postmistress woman of about fifty with warm brown skin and grey-streaked black hair in a neat bun under a small dark blue cap, round spectacles, a long dark blue coat with brass buttons, a big worn leather letter bag across her body, sensible boots, an ink stain on her fingers. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ic_marta.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3301,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original character: a round, cheerful innkeeper woman of about forty with rosy cheeks and curly auburn hair tied in a green scarf, a cream blouse with rolled sleeves, a copper-brown apron, a large brass key hanging on a ribbon round her neck, a tea towel over one shoulder. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ic_hesper.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3302,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original character: a tall, strong gearsmith woman of about thirty with dark skin and short silver-white hair, brass goggles pushed up on her forehead, a heavy leather apron over a sleeveless grey shirt, thick gloves, a belt of small tools, a large brass wrench held low in one hand. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ic_tobin.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3303,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original character: a thin, careful old man who is warden of a seal office, with a long grey moustache, a tall stiff collar, a dark green velvet coat with silver trim, white gloves, a small magnifying glass on a chain, and a round brass seal stamp held carefully in one hand. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ic_nella.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3304,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original character: a bright, eager girl of about twelve who winds the city clocks, with light brown skin, freckles and two short black plaits, a flat grey cap, a patched mustard-yellow jacket too big for her, short trousers, striped socks, sturdy boots, and a ring of large clock keys on her belt. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ic_fenwick.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3305,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. An original character: a friendly, untidy young tinker man of about twenty-five with messy sandy hair, a smudge of oil on his cheek, a patched brown waistcoat full of pockets over a white shirt, fingerless gloves, and a small round brass clockwork owl with big glass eyes perched on his shoulder. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ic_ticker.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3306,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A tick beetle: a clockwork beetle the size of a large dog, a domed shell of polished brass plates with fine rivets, six thin jointed steel legs, two wire feelers, small round amber glass eyes, and a big wind-up key turning on its back. Body turned to the left, seen from the side in three-quarter view, scuttling forward and ready to bite. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_courier.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3307,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A false courier: a thin man-sized clockwork messenger made of brass and tin, a smooth mask face with a painted fixed smile and blank round glass eyes, a dented postman cap, a tattered red coat over visible gears, a leather satchel stuffed with blank folded papers, one long arm holding out a blank sealed letter. Body turned to the left, seen from the side in three-quarter view, stepping forward stiffly. Whole body visible from head to feet, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_kite.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3308,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A whisper kite: a flying clockwork bird of thin tin and copper, wide wings made of riveted metal feathers stretched like a paper kite, a long tail of small silver bells on a wire, a narrow head with a brass ear trumpet instead of a beak, one round blue glass eye. Body turned to the left, seen from the side in three-quarter view, hovering in the air and ready to dive. Whole body and both wings visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_sentry.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3309,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A lockjaw sentry: a huge heavy guard machine of dark riveted iron with broad shoulders and thick arms, its head shaped like a giant padlock whose steel bar opens and shuts like a jaw, a round keyhole glowing orange where a face would be, chains hanging from its wrists, rust on its plates. Body turned to the left, seen from the side in three-quarter view, standing ready to strike. Whole body visible from head to feet, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_stoker.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 3310,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A furnace stoker: a squat round monster built from a black iron boiler on two short thick legs, a hinged furnace door in its belly glowing bright orange with fire inside, a short smoking chimney on its back, two heavy arms, one ending in a coal shovel, small glowing eye slits above the door. Body turned to the left, seen from the side in three-quarter view, stamping forward and ready to swing. Whole body visible from head to feet, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_rust.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3311,
+  "prompt": "Full body monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. A rust creeper: a low lizard-like creature made of crumbling red-brown rusted metal scraps, flaking plates, bent nails and old broken locks stuck together with grit, a long tail of rusty chain, two hooked claws, dull green glowing eyes, rust dust falling from it. Body turned to the left, seen from the side in three-quarter view, crawling forward and ready to pounce. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_regent.png",
+  "w": 1024,
+  "h": 1024,
+  "seed": 3312,
+  "prompt": "Full body boss monster art for a Japanese RPG, detailed painted fantasy illustration with rich shading. The clockwork regent: a towering clockwork giant of polished brass and black iron seated like a ruler, four long jointed arms, two holding sharp steel pens, one holding a great square seal stamp, one holding a fan of blank papers, a tall crown made of turning gears, a calm mask face with two cold white glass eyes, a huge coiled steel spring visible behind glass in its chest, a long robe of overlapping metal plates. Body turned to the left, seen from the side in three-quarter view, towering and ready to strike. Whole body visible, plain pure white background, no text, single creature."
+ },
+ {
+  "out": "art/source/ic_bg_brasswick.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3313,
+  "prompt": "Background painting for a Japanese RPG town screen, detailed painted fantasy concept art with rich colours. The main square of a great city of brass, brick and iron under a dull grey sky: tall narrow houses with copper roofs and many chimneys, a cosy inn with a glowing window on the left, a stately stone seal office with pillars, a post office with rows of brass pigeon-holes in the middle, a gearsmith forge glowing orange on the right, a great many clocks of all sizes on the walls and on iron posts, steam pipes, gas lamps, smooth stone paving on the ground, a huge clock tower far behind the roofs. Busy, clever, a little gloomy. Eye-level view across the square. The walls are plain brick and metal with nothing hanging on them: no signs, no signboards, no notice boards, no posters, no letters, no writing of any kind. The clock faces have plain marks only, no numbers. No characters, no people, no creatures, no interface."
+ },
+ {
+  "out": "art/source/ic_bg_rivet.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3314,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A wide iron road on a high bridge leading out of a city of brass: riveted iron railings and tall gas lamps along the back, great iron arches, steam rising from pipes below, rooftops, chimneys and clock towers in the hazy distance under a dull lead-grey sky with a pale dim sun. A wide flat floor of riveted iron plates and worn stone fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the road. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ic_bg_foundry.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3315,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A foundry yard at dusk: great brick furnaces with glowing orange mouths along the back, tall black chimneys pouring smoke, heaps of scrap metal and rusty gears, hanging chains and hooks, crucibles of bright molten metal, red light and drifting sparks. A wide flat floor of soot-dark flagstones and iron grating fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the yard. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ic_bg_keep.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3316,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A vast round hall at the top of a clock tower, behind the face of a giant clock: the huge pale glass clock face seen from the inside fills the back wall, its hands and plain marks showing as shadows, enormous brass gears turning on both sides, a great iron desk heaped with blank papers, hanging lamps, cold silver light through the glass. A wide flat floor of polished brass and dark iron tiles fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down across the hall. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ic_dg_keep1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3317,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. The entrance hall of a great clock tower: a floor of dark iron plates with brass edging, enormous slow-turning brass gears set into the walls on both sides, thick chains and weights hanging from the dark ceiling, gas lamps giving warm yellow light, a tall iron archway at the back leading further in. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ic_dg_keep2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3318,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A letter sorting hall inside a clock tower: a clean floor of pale stone tiles, walls covered from floor to ceiling in hundreds of small brass pigeon-holes stuffed with blank folded papers, brass tubes and chutes running overhead, loose blank papers drifting in the air, long empty sorting tables pushed to the sides, cool grey light from high windows. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ic_dg_keep3.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3319,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A pendulum gallery inside a clock tower: a wide floor of worn wooden boards, three giant brass pendulums hanging in a row at the back and swinging slowly, tall narrow windows with a dull grey sky outside, iron walkways above, a quiet sheltered corner on the left side with crates and a brazier, dust in the shafts of light. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ic_dg_keep4.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3320,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. Seen at eye level from inside the place, with a wide, clear, flat floor filling the lower half of the picture where characters can stand and walk. A vault chamber near the top of a clock tower: a floor of polished dark iron with a ring of brass inlay, and in the centre of the back wall a huge round vault door of old bronze with five rings that turn like the dials of a lock, glowing faintly gold, pipes and locked iron cabinets along the side walls, blue-white lamplight. No people, no creatures, no text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/ic_map.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3321,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A land of iron, brick and smoke under a grey sky. At the lower left a large walled city of brass and copper roofs with many chimneys and a wide main square. From its east gate an iron road on high bridges runs across the middle of the map. To the upper left, on a bare hill, a lonely old signal tower with a broken lamp. At the lower middle, under the third bridge of the road, a small hidden hollow beside a dark canal. To the right of the middle a wide foundry yard of furnaces glowing orange, black chimneys and scrap heaps. At the lower right a single round brick boiler house with one tall chimney and white steam. At the top right, on a rocky rise, one enormous dark clock tower far taller than everything else, its clock face glowing faintly silver. Grey canals, pipes and railway lines between the places. Winding paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/source/ic_bg_signal.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3322,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. The foot of an old stone signal tower on a bare windy hill: the round tower with a broken iron lamp cage at its top stands at the back, a weathered wooden door, one loose brick in the wall, dry grass and old iron posts, a city of chimneys and smoke far away below under a dull grey sky. A wide flat floor of bare earth and flat stones fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ic_bg_boiler.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3323,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. The inside of a round brick boiler house: one great copper boiler like a giant kettle at the back with a glass gauge and a brass wheel valve, fat riveted pipes along the walls, white steam curling near the roof, a small stool and a lantern beside the boiler, warm orange firelight. A wide flat floor of clean red brick fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ic_bg_drop.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 3324,
+  "prompt": "Background painting for a Japanese RPG battle screen, detailed painted fantasy concept art with rich colours. A hidden hollow under a great iron bridge: the dark riveted arch of the bridge overhead, a still canal at the back reflecting dim light, an old iron post box standing against a brick pillar with its door hanging open and brown paper parcels tied with string spilling out, moss, ferns and a single shaft of pale light. A wide flat floor of damp flagstones fills the whole lower half of the picture as empty open ground. High three-quarter camera angle looking slightly down. No characters, no people, no creatures, no text, no interface."
+ },
+ {
+  "out": "art/source/ic_prop_ledger.png",
+  "w": 768,
+  "h": 768,
+  "seed": 3325,
+  "prompt": "A single game prop for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A thick old post office ledger book bound in dark blue leather with brass corners and a brass clasp, a red ribbon marker, lying half out of an open dented tin box. The cover and pages are plain with no markings. Seen from the front, whole object visible, standing on the ground. Only the object, on a plain pure white background. No text, no letters, no writing, no frame."
+ },
+ {
+  "out": "art/source/ic_prop_seal.png",
+  "w": 768,
+  "h": 768,
+  "seed": 3326,
+  "prompt": "A single game prop for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small heavy iron strongbox with its lid open, lined with green velvet, and inside it one round brass seal stamp with a polished wooden handle; the face of the stamp shows a simple gear with twelve teeth. A stick of red sealing wax lies beside the box. Seen from the front, whole object visible, standing on the ground. Only the object, on a plain pure white background. No text, no letters, no writing, no frame."
+ },
+ {
+  "out": "art/source/ic_prop_order.png",
+  "w": 768,
+  "h": 768,
+  "seed": 3327,
+  "prompt": "A single game prop for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A sheet of cream parchment standing upright as if held up, covered only in rows of faint wavy ink lines in place of writing, with a large round red wax seal at the bottom showing a simple gear, and a torn corner. Seen from the front, whole object visible, standing on the ground. Only the object, on a plain pure white background. No text, no letters, no writing, no frame."
+ },
+ {
+  "out": "art/source/ic_item_cog.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3328,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A single bright brass cog wheel as wide as a hand, with neat square teeth and four round holes, a little oil shining on it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ic_item_spring.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3329,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A tightly coiled flat spiral clock spring of blue-tempered steel with a faint silver glow, the size of a fist. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ic_item_badge.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3330,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A round silver badge on a short dark blue ribbon, showing a simple raised gear with twelve teeth around a small sun. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ic_item_cap.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3331,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A flat grey cloth cap with a short peak, a small brass clock key pinned to its side and a narrow yellow band. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/ic_item_springs.png",
+  "w": 640,
+  "h": 640,
+  "seed": 3332,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A pair of brown leather ankle boots with brass buckles, each boot with a strong coiled steel spring fixed under its heel. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ }
+]
