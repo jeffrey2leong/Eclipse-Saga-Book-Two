@@ -11,7 +11,7 @@ No install, no account, no cost. Click and play.
 
 <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/"><img src="https://img.shields.io/badge/PLAY%20BOOK%20TWO-in%20your%20browser-ffb300?style=for-the-badge" alt="Play Book Two in your browser"></a>
 
-<img src="https://img.shields.io/badge/playable%20now-Book%20Two%20v1.2.1-2ea44f?style=flat-square" alt="Playable now: Book Two v1.2.1">
+<img src="https://img.shields.io/badge/playable%20now-Book%20Two%20v1.2.2-2ea44f?style=flat-square" alt="Playable now: Book Two v1.2.2">
 <img src="https://img.shields.io/badge/continues%20from-Book%20One-1f6feb?style=flat-square" alt="Continues from Book One">
 <img src="https://img.shields.io/badge/the%20saga-three%20books%2C%20all%20out-c8102e?style=flat-square" alt="The saga: three books, all out">
 <img src="https://img.shields.io/badge/code-MIT-2ea44f?style=flat-square" alt="Code licence: MIT">
@@ -30,9 +30,9 @@ No install, no account, no cost. Click and play.
 
 | Status | What |
 |---|---|
-| **Playable now** | **Eclipse Saga, Book Two: The Four Dark Suns (v1.2.1).** Four lands under four dark suns, each with a town, two roads, a dungeon and a Shadow Lord. Two new heroes, a ship, a painted world map, a dragon to teach, and questions on cybersecurity, maths, science and AI built into the adventure. With the hero stories of Suri and Vega. [Play it here.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/) |
-| **Also playable** | **Book One: The Black Sun (v1.2.1).** Where the story starts. [Play Book One.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One). |
-| **Also playable** | **Book Three: The Sixth Element (v1.0.1).** Where the story ends, above the clouds. When Book Two ends, one click continues in Book Three with the same party. [Play Book Three.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three). |
+| **Playable now** | **Eclipse Saga, Book Two: The Four Dark Suns (v1.2.2).** Four lands under four dark suns, each with a town, two roads, a dungeon and a Shadow Lord. Two new heroes, a ship, a painted world map, a dragon to teach, and questions on cybersecurity, maths, science and AI built into the adventure. With the hero stories of Suri and Vega. [Play it here.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/) |
+| **Also playable** | **Book One: The Black Sun (v1.2.2).** Where the story starts. [Play Book One.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-One). |
+| **Also playable** | **Book Three: The Sixth Element (v1.0.2).** Where the story ends, above the clouds. When Book Two ends, one click continues in Book Three with the same party. [Play Book Three.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three). |
 
 ### Coming from Book One? For parents, in three lines
 
